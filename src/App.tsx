@@ -1,3 +1,4 @@
+import { Link } from '@tanstack/react-router'
 import { Eye, EyeOff } from 'lucide-react'
 import { Button } from './components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './components/ui/card'
@@ -62,9 +63,9 @@ function App() {
               </div>
             </div>
             <div className="text-sm">
-              <a href="/forgot-password" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
+              <Link to="/forgot-password" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
                 Forgot password?
-              </a>
+              </Link>
             </div>
             <Button
               type="submit"
@@ -75,9 +76,9 @@ function App() {
             </Button>
             <div className="text-center text-sm pt-2">
               <span className="text-muted-foreground">Not an existing user? </span>
-              <a href="/signup" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
+              <Link to="/signup" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
                 Sign up
-              </a>
+              </Link>
             </div>
           </form>
         </CardContent>

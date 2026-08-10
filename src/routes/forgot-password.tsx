@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import { Button } from '../components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card'
 import { Input } from '../components/ui/input'
@@ -55,9 +55,9 @@ function ForgotPassword() {
             </Button>
             <div className="text-center text-sm pt-2">
               <span className="text-muted-foreground">Remember your password? </span>
-              <a href="/" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
+              <Link to="/" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
                 Sign in
-              </a>
+              </Link>
             </div>
           </form>
         </CardContent>
