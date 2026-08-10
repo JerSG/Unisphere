@@ -61,6 +61,11 @@ function App() {
                 </button>
               </div>
             </div>
+            <div className="text-sm">
+              <a href="/forgot-password" className="text-primary font-semibold hover:underline hover:text-primary/90 transition-colors">
+                Forgot password?
+              </a>
+            </div>
             <Button
               type="submit"
               className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold"
